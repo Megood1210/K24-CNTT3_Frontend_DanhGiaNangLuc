@@ -2,8 +2,8 @@
 
 - **Mã đề:** 01
 - **Họ tên:** Lê Hoàng Xuân Vinh
-- **Lớp:** (Điền lớp của bạn)
-- **Link repository:** 
+- **Lớp:** HN-KS24-CNTT3
+- **Link repository:** https://github.com/Megood1210/K24-CNTT3_Frontend_DanhGiaNangLuc 
 - **Hệ điều hành (Windows/macOS):** Windows
 - **Mã commit P2 đã nộp trước phút 90 (gõ `git log --oneline -1`):** (Điền sau khi commit P2)
 - **Phiên bản Node.js (gõ `node -v`):** v22.18.0
